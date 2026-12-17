@@ -1,0 +1,52 @@
+# objects.txt - one object per line (for example: water bottle)
+# Lines starting with # are ignored. Save this file, then press R in the app.
+pen
+pencil
+marker
+phone
+banana
+apple
+book
+calculator
+water bottle
+headphones
+keys
+mug
+notebook
+laptop
+computer mouse
+remote control
+wallet
+sunglasses
+eyeglasses
+scissors
+stapler
+ruler
+eraser
+highlighter
+roll of tape
+charging cable
+earbuds case
+coffee cup
+soda can
+spoon
+fork
+toothbrush
+comb
+hairbrush
+tennis ball
+orange
+sandwich
+granola bar
+bag of chips
+plate
+bowl
+baseball cap
+glove
+sock
+teddy bear
+umbrella
+flashlight
+candle
+potted plant
+tissue box

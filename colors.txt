@@ -1,0 +1,13 @@
+# colors.txt - one color per line (for example: light blue)
+# Lines starting with # are ignored. Save this file, then press R in the app.
+red
+blue
+green
+yellow
+black
+white
+orange
+purple
+pink
+brown
+gray

@@ -1,0 +1,11 @@
+# actions.txt - one action per line, written so it fits
+# 'A person ___ a red pen.'  (for example: drinking from)
+# Lines starting with # are ignored. Save this file, then press R in the app.
+holding
+writing with
+pointing with
+eating
+drinking from
+using
+showing
+looking at
