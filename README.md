@@ -1,4 +1,4 @@
-# What Am I Holding? — Pictures and Words in the Same Language
+# What Am I Holding? — Pictures and Words in the Same Language 🤲
 
 ENGR-126 · Vibe Coding with AI · VCU College of Engineering · Project 12
 
